@@ -1,0 +1,197 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f4f3ee">
+  <meta name="description" content="Contact details.">
+  <title>Contact</title>
+  <style>
+    :root {
+      color-scheme: light;
+      font-family: "DM Sans", "Segoe UI", sans-serif;
+      color: #202b25;
+      background: #f4f3ee;
+      font-synthesis: none;
+      text-rendering: optimizeLegibility;
+      -webkit-font-smoothing: antialiased;
+      --ink: #202b25;
+      --muted: #657069;
+      --green: #245c45;
+      --coral: #e8795b;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      min-width: 320px;
+      min-height: 100vh;
+      margin: 0;
+      display: grid;
+      grid-template-rows: auto 1fr auto;
+      background-image: radial-gradient(#c9cdc3 0.7px, transparent 0.7px);
+      background-size: 18px 18px;
+    }
+
+    .topbar,
+    .footer {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 24px clamp(22px, 6vw, 88px);
+    }
+
+    .wordmark,
+    .back-link {
+      color: var(--ink);
+      font-size: 14px;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-decoration: none;
+      text-transform: uppercase;
+    }
+
+    .status {
+      color: var(--muted);
+      font-size: 13px;
+    }
+
+    main {
+      display: grid;
+      align-content: center;
+      justify-items: center;
+      padding: 48px 24px 72px;
+      text-align: center;
+    }
+
+    .eyebrow {
+      margin: 0 0 18px;
+      color: var(--green);
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+    }
+
+    h1 {
+      max-width: 780px;
+      margin: 0;
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: clamp(52px, 9vw, 88px);
+      font-weight: 400;
+      line-height: 0.98;
+    }
+
+    h1 span {
+      color: var(--green);
+      font-style: italic;
+    }
+
+    .intro {
+      max-width: 430px;
+      margin: 24px 0 0;
+      color: var(--muted);
+      font-size: 16px;
+      line-height: 1.7;
+    }
+
+    .email-link {
+      display: inline-flex;
+      max-width: 100%;
+      align-items: center;
+      gap: 12px;
+      margin-top: 34px;
+      padding: 14px 18px;
+      border: 1px solid var(--green);
+      border-radius: 2px;
+      color: var(--green);
+      font-size: 15px;
+      text-decoration: none;
+      overflow-wrap: anywhere;
+      transition: background-color 160ms ease, color 160ms ease;
+    }
+
+    .email-link:hover,
+    .email-link:focus-visible {
+      background: var(--green);
+      color: #fff;
+    }
+
+    .email-link svg {
+      width: 19px;
+      height: 19px;
+      flex: 0 0 auto;
+    }
+
+    .wordmark:focus-visible,
+    .back-link:focus-visible,
+    .email-link:focus-visible {
+      outline: 3px solid var(--coral);
+      outline-offset: 4px;
+    }
+
+    .footer {
+      color: var(--muted);
+      font-size: 12px;
+    }
+
+    @media (max-width: 520px) {
+      .topbar,
+      .footer {
+        padding: 20px;
+      }
+
+      main {
+        padding-inline: 22px;
+      }
+
+      .intro {
+        font-size: 15px;
+      }
+
+      .email-link {
+        gap: 9px;
+        padding-inline: 12px;
+        font-size: 14px;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      *,
+      *::before,
+      *::after {
+        scroll-behavior: auto !important;
+        transition-duration: 0.01ms !important;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <a class="wordmark" href="./index.html">Start here</a>
+    <span class="status">Contact</span>
+  </header>
+
+  <main>
+    <p class="eyebrow">Contact details</p>
+    <h1>Let’s<br><span>connect.</span></h1>
+    <p class="intro">For questions or opportunities, reach me by email.</p>
+    <section id="contact" aria-label="Email contact">
+      <a class="email-link" href="mailto:akshayashunmugam@gmil.com">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <rect x="3" y="5" width="18" height="14" rx="2" />
+          <path d="m3 7 9 6 9-6" />
+        </svg>
+        <span>akshayashunmugam@gmil.com</span>
+      </a>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <a class="back-link" href="./index.html">Back to home</a>
+    <span>Contact</span>
+  </footer>
+</body>
+</html>
