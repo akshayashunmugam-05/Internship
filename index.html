@@ -1,0 +1,193 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f4f3ee">
+  <meta name="description" content="A simple starting point for your next idea.">
+  <title>Welcome</title>
+  <style>
+    :root {
+      color-scheme: light;
+      font-family: "DM Sans", "Segoe UI", sans-serif;
+      color: #202b25;
+      background: #f4f3ee;
+      font-synthesis: none;
+      text-rendering: optimizeLegibility;
+      -webkit-font-smoothing: antialiased;
+      --ink: #202b25;
+      --muted: #657069;
+      --green: #245c45;
+      --coral: #e8795b;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      min-width: 320px;
+      min-height: 100vh;
+      margin: 0;
+      display: grid;
+      grid-template-rows: auto 1fr auto;
+      background-image: radial-gradient(#c9cdc3 0.7px, transparent 0.7px);
+      background-size: 18px 18px;
+    }
+
+    .topbar,
+    .footer {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 24px clamp(22px, 6vw, 88px);
+    }
+
+    .wordmark {
+      color: var(--ink);
+      font-size: 14px;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-decoration: none;
+      text-transform: uppercase;
+    }
+
+    .status {
+      display: inline-flex;
+      align-items: center;
+      gap: 9px;
+      color: var(--muted);
+      font-size: 13px;
+    }
+
+    .status::before {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: var(--coral);
+      content: "";
+    }
+
+    main {
+      display: grid;
+      align-content: center;
+      justify-items: center;
+      padding: 48px 24px 72px;
+      text-align: center;
+    }
+
+    .eyebrow {
+      margin: 0 0 18px;
+      color: var(--green);
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+    }
+
+    h1 {
+      max-width: 780px;
+      margin: 0;
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: clamp(52px, 9vw, 104px);
+      font-weight: 400;
+      line-height: 0.98;
+    }
+
+    h1 span {
+      color: var(--green);
+      font-style: italic;
+    }
+
+    .intro {
+      max-width: 430px;
+      margin: 24px 0 0;
+      color: var(--muted);
+      font-size: 16px;
+      line-height: 1.7;
+    }
+
+    .start-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 12px;
+      margin-top: 34px;
+      padding: 14px 19px;
+      border: 1px solid var(--green);
+      border-radius: 2px;
+      background: var(--green);
+      color: #fff;
+      font-size: 14px;
+      font-weight: 600;
+      text-decoration: none;
+      transition: background-color 160ms ease, color 160ms ease;
+    }
+
+    .start-link:hover,
+    .start-link:focus-visible {
+      background: transparent;
+      color: var(--green);
+    }
+
+    .start-link:focus-visible,
+    .wordmark:focus-visible {
+      outline: 3px solid var(--coral);
+      outline-offset: 4px;
+    }
+
+    .arrow {
+      font-size: 18px;
+      line-height: 1;
+    }
+
+    .footer {
+      color: var(--muted);
+      font-size: 12px;
+    }
+
+    @media (max-width: 520px) {
+      .topbar,
+      .footer {
+        padding: 20px;
+      }
+
+      main {
+        padding-inline: 22px;
+      }
+
+      .intro {
+        font-size: 15px;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      *,
+      *::before,
+      *::after {
+        scroll-behavior: auto !important;
+        transition-duration: 0.01ms !important;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <a class="wordmark" href="./" aria-label="Welcome home">Start here</a>
+    <span class="status">A fresh start</span>
+  </header>
+
+  <main>
+    <p class="eyebrow">A page of your own</p>
+    <h1>Hello,<br><span>world.</span></h1>
+    <p class="intro">This is your starting point. Shape it into something that feels like you.</p>
+    <a class="start-link" href="mailto:hello@example.com">
+      Get in touch <span class="arrow" aria-hidden="true">&#8599;</span>
+    </a>
+  </main>
+
+  <footer class="footer">
+    <span>Made for what comes next.</span>
+    <span>&copy; <span id="year">2026</span></span>
+  </footer>
+</body>
+</html>
